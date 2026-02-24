@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex2"/>
+        <attribute name="authors" value="DEV"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-19 03:11:22 "/>
+        <attribute name="created" value="REVWO0RFVl9TTDAxXzIxOzIwMjYtMDItMTk7IjAyOjQ3OjIyICI7MjE4NQ=="/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzIxOzIwMjYtMDItMTk7IjAzOjExOjIyICI7MTsyMjg1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="NUMERO" type="Integer" array="False" size=""/>
+            <output expression="&quot;DIGITE UM NUMERO&quot;" newline="True"/>
+            <input variable="NUMERO"/>
+            <output expression="NUMERO +1" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
