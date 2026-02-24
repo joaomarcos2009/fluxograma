@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="nota"/>
+        <attribute name="authors" value="DEV"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-24 11:00:17 "/>
+        <attribute name="created" value="REVWO0RFVl9TTDAxXzEwOzIwMjYtMDItMTk7IjAzOjI1OjExICI7MjE3OA=="/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzEwOzIwMjYtMDItMjQ7IjEwOjEzOjQ0ICI7MzsyMjg1"/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzIxOzIwMjYtMDItMjQ7IjExOjAwOjE3ICI7MTsyMjgy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nota" type="Real" array="False" size=""/>
+            <declare name="N1, N2, N3" type="Real" array="False" size=""/>
+            <declare name="media" type="Real" array="False" size=""/>
+            <output expression="&quot;Quais foram suas notas da etapa?&quot;" newline="True"/>
+            <input variable="nota"/>
+            <input variable="N1"/>
+            <input variable="N2"/>
+            <input variable="N3"/>
+            <assign variable="media" expression="(N1+N2+N3)/3"/>
+            <if expression="nota&gt;=7">
+                <then>
+                    <output expression="&quot;Voc&#234; passou!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="nota&gt;=5">
+                        <then>
+                            <output expression="&quot;Voc&#234; esta de recupera&#231;&#227;o&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Voc&#234; foi reprovado&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

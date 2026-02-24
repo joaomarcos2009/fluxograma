@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex4"/>
+        <attribute name="authors" value="DEV"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-19 03:46:15 "/>
+        <attribute name="created" value="REVWO0RFVl9TTDAxXzIxOzIwMjYtMDItMTk7IjAzOjE5OjUzICI7MjE4OQ=="/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzIxOzIwMjYtMDItMTk7IjAzOjQ2OjE1ICI7MjsyMjk2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="C" type="Integer" array="False" size=""/>
+            <output expression="&quot;digite uma temperatura em celcius e transfotme em fahrenheit&quot;" newline="True"/>
+            <input variable="C"/>
+            <assign variable="C" expression="(C*9/5)+32"/>
+            <output expression="C &amp; &quot; fahrenheit&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

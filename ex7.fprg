@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex7"/>
+        <attribute name="authors" value="DEV"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-19 03:58:36 "/>
+        <attribute name="created" value="REVWO0RFVl9TTDAxXzIxOzIwMjYtMDItMTk7IjAzOjUyOjU4ICI7MjE5MQ=="/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzIxOzIwMjYtMDItMTk7IjAzOjU4OjM2ICI7MTsyMzAx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c" type="Integer" array="False" size=""/>
+            <declare name="tr&#234;s" type="Real" array="False" size=""/>
+            <output expression="&quot;digite tres numeros e somarei eles e dividirei dps seguindo essa ordem(a+b)/c&quot;" newline="True"/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <assign variable="tr&#234;s" expression="(a+b)/c"/>
+            <output expression="" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

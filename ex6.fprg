@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Pontua&#231;ao"/>
+        <attribute name="authors" value="DEV"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-24 10:58:14 "/>
+        <attribute name="created" value="REVWO0RFVl9TTDAxXzEwOzIwMjYtMDItMTk7IjAzOjMxOjQ3ICI7MjE4NA=="/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzEwOzIwMjYtMDItMTk7IjAzOjQ2OjI0ICI7MTsyMjkz"/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzIxOzIwMjYtMDItMjQ7IjEwOjU4OjE0ICI7MTsyMjkx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="T" type="String" array="False" size=""/>
+            <declare name="V, E" type="Integer" array="False" size=""/>
+            <declare name="P" type="Integer" array="False" size=""/>
+            <output expression="&quot;Me diga qual &#233; o time&quot;" newline="True"/>
+            <input variable="T"/>
+            <output expression="&quot;Me diga a quantidade de vitorias e empates&quot;" newline="True"/>
+            <input variable="V"/>
+            <input variable="E"/>
+            <assign variable="V" expression="V*3"/>
+            <assign variable="E" expression="E*1"/>
+            <assign variable="P" expression="V+E"/>
+            <output expression="&quot;A quantidade de pontos que o &quot; &amp;T&amp; &quot; foi &quot; &amp;P" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

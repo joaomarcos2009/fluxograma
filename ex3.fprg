@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EX3"/>
+        <attribute name="authors" value="DEV"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-19 03:19:41 "/>
+        <attribute name="created" value="REVWO0RFVl9TTDAxXzIxOzIwMjYtMDItMTk7IjAzOjExOjQwICI7MjE3Nw=="/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzIxOzIwMjYtMDItMTk7IjAzOjE5OjQxICI7MTsyMjk0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="N1, N2" type="Integer" array="False" size=""/>
+            <output expression="&quot;digite duas medidas que eu direi a area da figura&quot;" newline="True"/>
+            <input variable="N1"/>
+            <input variable="N2"/>
+            <output expression="N1*N2" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
